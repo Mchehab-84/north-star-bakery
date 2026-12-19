@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and preorders | North Star Bakery</title>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Breads, pastries and cakes</a></li>
+      <li><a href="about.html">Our story</a></li>
+      <li><a href="contact.html" aria-current="page">Contact and preorders</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<h1>Contact and preorders</h1>
+<address>North Star Bakery, 24 Maple Lane, Torrance, CA</address>
+<p>Tuesday through Sunday, 7 a.m. to 3 p.m. Closed Mondays.</p>
+<p>We’ll email you to confirm your request before pickup.</p>
+<form method="post">
+  <fieldset>
+    <legend>Your contact information</legend>
+    <p><label for="name">Full name (required)</label>
+      <input id="name" name="name" autocomplete="name" required></p>
+    <p><label for="email">Email (required)</label>
+      <input type="email" id="email" name="email"
+             autocomplete="email" required></p>
+  </fieldset>
+  <fieldset>
+    <legend>How can we help?</legend>
+    <p><label for="type">Request type (required)</label>
+      <select id="type" name="request" required>
+        <option value="">Choose a request</option>
+        <option value="preorder">Preorder</option>
+        <option value="question">General question</option>
+      </select></p>
+    <p><label for="pickup">Pickup date (for preorders)</label>
+      <input type="date" id="pickup" name="pickup"></p>
+    <p><label for="details">Items and quantities or question (required)</label>
+      <textarea id="details" name="details" rows="4"
+                maxlength="800" required></textarea></p>
+    <p><label for="allergy">Allergy notes (optional)</label>
+      <textarea id="allergy" name="allergy" rows="2"></textarea></p>
+  </fieldset>
+  <button type="submit">Send request</button>
+</form>
+</main>
+<footer><p>North Star Bakery · Torrance, California</p></footer>
+</body>
+</html>
