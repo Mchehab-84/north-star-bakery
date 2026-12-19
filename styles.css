@@ -185,3 +185,48 @@ footer {
     font-size: 2.5rem;
   }
 }
+
+/* Interactive favorites and validation feedback */
+.favorites-panel {
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border: 1px solid var(--brown);
+  border-radius: 6px;
+}
+.favorites-panel h2 {
+  margin-top: 0;
+}
+.favorite-buttons {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  gap: 0.5rem;
+}
+.favorite-buttons button[aria-pressed="true"] {
+  background-color: var(--peach);
+  color: var(--charcoal);
+}
+#favorite-summary, #form-status {
+  font-weight: bold;
+  color: var(--brown);
+}
+.field-error {
+  display: block;
+  color: var(--brown);
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+.field-error:empty {
+  display: none;
+}
+[aria-invalid="true"] {
+  outline: 2px solid var(--brown);
+}
+@media (min-width: 700px) {
+  .favorite-buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
